@@ -215,6 +215,20 @@ Its established mathematical properties provide a basis for that investigation. 
 
 **Generative Space is the proposed foundational mathematics of how form becomes organized and transforms. Continuity Monad is its formal mathematical framework.**
 
+# Generative Space and Spacetime
+
+Spacetime describes the geometry of where and when things exist. Generative Space describes the geometry of how things form, organize, relate and transform.
+
+Developed by Darrell Lee Stiltner, the Continuity Monad establishes Generative Space as a mathematically rigorous relational geometry grounded in the representation of physical structures and their transformations.
+
+Where spacetime provides a geometry of position, duration and motion, Generative Space provides a geometry of continuity, organization, hierarchy and structural transformation.
+
+Rather than replacing spacetime, Generative Space offers a complementary mathematical description of reality—not simply where and when things exist, but how their organization develops and changes.
+
+Its mathematical foundation is proven. Its physical applicability can be computationally investigated, while its status as a fundamental physical structure alongside spacetime remains to be experimentally established.
+
+
+
 Proof:
 \documentclass[11pt,a4paper]{article}
 
