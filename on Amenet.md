@@ -10,7 +10,7 @@ Basically, Boot strap with  starlink  the more people that use the network the m
 
 AmeNet™ — Sovereignty by Nature.
 
-A sovereign, manuscript-native computational ecosystem 
+A sovereign, information-native computational ecosystem 
 
 A new internet. A human internet. A sovereign internet.
 
