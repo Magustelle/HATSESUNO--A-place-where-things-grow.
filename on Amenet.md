@@ -10,7 +10,7 @@ Basically, Boot strap with  starlink  the more people that use the network the m
 
 AmeNet™ — Sovereignty by Nature.
 
-A sovereign, manuscript-native computational ecosystem
+A sovereign, manuscript-native computational ecosystem 
 
 A new internet. A human internet. A sovereign internet.
 
@@ -6547,3 +6547,261 @@ Recovery MUST be automatic and MUST NOT require:
 - Central coordination
 - Consensus algorithms
 End of archival record.
+Manuscript-native knowledge, literature and computational expression
+A sovereign, manuscript-native computational ecosystem
+
+Creator: Darrell Lee Stiltner (Leela)
+Record date: December 28, 2026
+Document class: Independent architectural addendum — proposed manuscript-native semantic and execution specification, revision 1.0
+© 2025–2026 Darrell Lee Stiltner. All rights reserved.
+1. Fundamental definition
+AmeNet is not solely designed to connect devices or distribute computational workloads. It is also designed to provide an environment in which structured written knowledge, literature, logic, relationships, and their recorded history become native computational material.
+
+The White-Net supplies the sovereign distributed computing and communication foundation. The manuscript-native architecture supplies the representation, interpretation, transformation, memory, execution, and evolution of knowledge that can exist within that foundation.
+
+A manuscript is therefore understood in two distinct capacities:
+- As expression: a readable body of knowledge, narrative, mathematical reasoning, descriptions, instructions, rules, or relationships.
+- As a computational object: a structured, self-describing representation of that expression, capable of being identified, interpreted, queried, transformed, linked, verified, retained, and, where formally declared and authorized, executed by the runtime.
+The ordinary act of writing a document does not make its prose executable. Execution requires a defined language or structured operation, formal semantics, an interpreter or compatible runtime, validated inputs, and permission. Literature may remain literature while still becoming computationally addressable and structurally meaningful.
+
+Manuscript-native computation is the intended integration of written expression and structured executable meaning into the foundational memory and operations of a computational ecosystem.
+
+This addendum extends the architecture of AmeNet without replacing its original manuscript or White-Net specifications. It expresses proposed target capabilities, not a claim that the entire knowledge-processing engine has already been implemented.
+2. The two constitutive domains of AmeNet
+Domain	What it provides
+Sovereign White-Net	Device identity, authenticated communication, transport-independent connectivity, distributed memory, synchronization, resource participation and computation.
+Manuscript-native knowledge environment	Structured expression, literary and semantic relationships, knowledge retrieval, provenance, transformation, declared logic, execution and evolving manuscript state.
+Integrated AmeNet ecosystem	A locally sovereign and distributed environment in which knowledge and computational operations can be retained, processed and shared under common authorization and integrity rules.
+These are complementary dimensions of a single intended architecture. Neither alone is the complete ecosystem. A network that only transmits text does not establish manuscript-native execution. A structured document that can execute a local operation does not by itself establish a sovereign distributed ecosystem.
+3. Constitutive manuscript-native principles
+1. Structural representation: written material has meaningful units and relationships within a declared schema.
+2. Addressability: works, revisions, units, relationships and operations can be identified and retrieved.
+3. Semantic interpretation: units can carry declared meaning, types, contexts and relationships, without requiring every natural-language sentence to possess a formal executable meaning.
+4. Computability: permitted operations can act on the structured content and its relationships.
+5. Execution: formally declared, supported and authorized logic can produce computational results.
+6. Sovereign memory: original material, derived material and committed state remain governed by local storage and participation policies.
+7. Lineage: each transformation can retain an inspectable relationship to its inputs, operations, authorizing parties and prior states.
+8. Evolution: authorized revisions, annotations, extensions and derived forms can be created without silently overwriting the original record.
+9. Distribution: permitted manuscript material and operations may synchronize across authenticated, eligible nodes.
+10. Verification: integrity, origin, execution results and evidential status can be checked under declared methods and assumptions.
+11. Interoperability: compatible implementations can exchange structured information without losing essential meaning or authorization.
+12. Continuity: retained manuscripts, relationships and provenance can be restored and processed in later sessions, subject to available valid copies and compatible interpreters.
+The manuscript is the unit of expression. The structured manuscript object is its computational representation. The runtime is the mechanism that interprets and performs authorized operations. The White-Net is the environment across which those objects and operations can circulate.
+4. Native component responsibilities
+AmeNet constituent	Knowledge and literature function
+Ame Kernel	Governs the local lifecycle, authorization, isolation and resource limits of manuscript operations.
+Frequency	Describes permitted identity, capability and resonance relationships that may guide knowledge discovery and distribution, without being a substitute for access control.
+Puddle	Stores locally controlled works, structured units, manuscript state, indexes, revisions, derived records and permissions.
+Deep Puddle	Intended long-term archival retention, integrity checking, retrieval, migration and continuity.
+Scrub	Proposed controlled ingestion and normalization of authorized source material, producing derived representations while preserving original provenance.
+Prism Layer	Proposed interpretation and transformation environment for declared semantic, literary, logical and analytical operations.
+Sutra	Structured record of an observation, claim, relation, transformation, operation, result or state transition, including kind, lineage, payload and time.
+dLedger	Append-only lineage record of committed events, manuscript revisions, evidence and transformations.
+TaoRain	Deterministic or explicitly controlled execution and settlement boundaries, according to the declared operation.
+Orchard	Isolated application and execution space for manuscript-defined or manuscript-associated logic and permitted knowledge-processing operations.
+Vapor	Authorized transferable representation of a manuscript record, reference, revision, operation or result, subject to expiry and distribution policy.
+Cloud	Shared, authenticated memory of defined manuscript records and relationships among consenting eligible nodes.
+Storm	Authenticated coordination event through which eligible material, permitted computation or verified results are delivered or synchronized.
+CloudSync	Reconciliation of authorized manuscript records, lineage, revisions and shared state.
+Atmosphere	Distributed view of discoverable knowledge references, capabilities, participant availability and relevant Cloud and Storm state.
+The manuscript-native layer does not necessitate a central repository of all human knowledge. Each node can retain its own corpus, permissions, interpretations and local computation. Shared objects can propagate only under the applicable authorization and transport conditions.
+5. The manuscript as a native computational object
+A manifold of written expression may be represented within a manuscript object: prose, poetry, narrative, research, technical specifications, mathematical statements, logical rules, definitions, descriptions, linked evidence, translations, annotations, and executable declarations.
+
+The fundamental structure distinguishes the following layers:
+Layer	Role
+Original expression	The supplied text or source artifact, retained in its authentic original form where authorized.
+Manuscript structure	Ordered and hierarchical units, such as work, chapter, section, passage, line, assertion and declaration.
+Semantic representation	Declared concepts, relations, entities, context, types, references and interpretive metadata.
+Computational declarations	Formally structured operations, dependencies, inputs, permissions, conditions and expected outputs.
+Runtime state	Committed and provisional values, execution progress, checkpoints and resource information.
+Lineage and evidence	Authorship, source references, version relationships, transformations, results, verification and confidence records.
+Presentation	Human-readable or machine-readable forms of the same authorized material.
+These layers are distinct but linked. A human-readable rendering SHOULD remain traceable to its underlying source and version. A semantic transformation MUST NOT be presented as verbatim original expression. A generated assertion MUST NOT be represented as verified knowledge merely because it was computed.
+
+Different media MAY be incorporated by typed reference or authorized content representation. Manuscript-native describes the semantic and operational foundation; it does not imply that binary encodings, images, audio, databases, hardware or machine instructions cease to exist.
+6. Proposed manuscript record contract
+A manuscript-native object SHOULD provide the following semantic fields. This contract defines the intended meaning of records, not a completed file format or on-wire syntax.
+Field or field group	Required meaning
+Logical manuscript identity	Stable identity of a work or structured collection across compatible revisions.
+Revision identity	Commitment identifying the exact particular revision, independent of human-readable title.
+Schema and version	The declared representation profile and compatibility requirements.
+Record kind	Work, passage, concept, assertion, relation, rule, observation, transformation, operation, result, annotation or other defined type.
+Source representation	Authorized original content or a resolvable reference with an integrity commitment.
+Structural location	Parent, ordering, range or other declared position within the manuscript.
+Content and language	Text or typed material and relevant language, script, notation or encoding information.
+Semantic context	Declared domain, narrative world, context, interpretation or scope.
+Relationships	Typed references to other units, manuscripts, concepts and dependencies.
+Evidential status	What the record expresses and how it is supported, contested, fictional, hypothetical, derived or unverified.
+Computational declarations	Optional operations, dependencies, inputs, output contracts and execution profile.
+Authorship and permissions	Source attribution, relevant authorization, retention, transformation and sharing constraints.
+Lineage	Parents, source anchors, transformations, producing actor or process and prior state.
+Time and ordering	Relevant timestamps, sequence information or causal metadata, as appropriate.
+Integrity and verification	Content commitments, signatures, validation evidence and declared verification method.
+An implementable profile MUST define how these fields are encoded, normalized, validated, referenced and versioned. An object with invalid structure MUST NOT be admitted to executable processing as if it were valid.
+7. Literary structure and the representation of knowledge
+AmeNet is intended to operate on literature as an organized expression of knowledge, narrative, culture, imagination and relationships, not merely as a sequence of characters.
+
+The literary structure may include works, volumes, chapters, sequences, passages, voices, viewpoints, concepts, characters, locations, events, themes, temporal relationships and cross-references. The representation SHOULD support multiple genres and languages without requiring all literature to be reduced to a single semantic theory.
+
+A literary manuscript MAY therefore be organized into:
+- Hierarchical structure and reading order.
+- Typed links between passages, concepts, entities, events and other works.
+- Narrative chronology and the distinction between narrated order and event order.
+- Relationships within explicitly identified fictional, hypothetical or conceptual contexts.
+- Interpretations, critical readings, annotations, commentary and alternative perspectives.
+- Aligned translations and revised versions, with preserved source links.
+- Declared executable rules or simulations associated with the manuscript where appropriate.
+A narrative event is not automatically an assertion about the physical world. A mathematical declaration is not automatically proven. A commentary or translation is not the original work. Contradictory interpretations need not be forced into agreement. These distinctions are essential to treating literature and knowledge as computationally structured material without destroying their meaning.
+8. Semantic relationships and knowledge operations
+The semantic layer makes declared relationships within and across manuscripts computationally accessible.
+
+A knowledge relation SHOULD identify its subject or originating unit, relationship type, related unit or object, context, provenance, evidence where applicable, and validity or uncertainty. Relation types and their interpretation MUST be governed by a versioned schema or ontology profile.
+
+The intended knowledge operations include:
+Operation	Result
+Identification	Resolves a manuscript, passage, revision or concept according to authorized identifiers and indexes.
+Retrieval	Obtains permitted original or derived records from local memory or reachable eligible Cloud holders.
+Indexing	Organizes authorized structural and semantic metadata for retrieval; private content remains protected.
+Query	Selects relevant records by structure, declared meaning, relationships, context, evidence or other supported criteria.
+Traversal	Follows permitted cross-references and typed knowledge relationships.
+Comparison	Identifies structural, textual or declared semantic differences between authorized objects or revisions.
+Annotation and interpretation	Adds a separately attributable observation or viewpoint linked to its source.
+Transformation	Applies a declared normalization, translation, extraction, organization or other permitted method to produce a derived record.
+Composition	Combines authorized units into a new structured manuscript while retaining source relationships.
+Inference	Derives a result using a formally declared rule or explicitly identified heuristic, with assumptions and lineage preserved.
+Evaluation	Executes a supported, authorized operation on declared inputs and produces an inspectable result.
+Revision and reconciliation	Tracks authorized changes, compares diverging forms and settles or preserves conflicts under the declared policy.
+These operations allow the system to work on structured knowledge as computational material. They do not imply an automatic ability to understand every text correctly. Semantic interpretation may require author declarations, domain rules, user annotation, or a separately identified analytical model. A model-produced interpretation is a derived record and may be wrong.
+9. Scrub, Prism and the hydrological transformation cycle
+The manuscript-native process expands the hydrological architecture into explicit knowledge movement and transformation:
+Authorized source expression
+    → Scrub ingestion and structural validation
+    → Puddle: original and derived manuscript records
+    → Prism: declared interpretation / semantic relationships
+    → Sutra: structured observation, claim or lineage
+    → Orchard: authorized query, transformation or execution
+    → TaoRain: validation and settlement of result
+    → dLedger: committed provenance and state transition
+    → Puddle / Deep Puddle: retained knowledge and state
+    → optional authorized Vapor
+    → eligible Cloud condensation and Storm delivery
+    → participating Puddles / Orchards
+    → further authorized interpretation and evolution
+Scrub is the proposed entry and normalization facility. It MAY remove irrelevant presentation artifacts from a derived copy or translate material into a consistent structure. It MUST NOT silently discard the original content, source attribution, relevant context, permission information, evidence or uncertainty. Any authorized omission or alteration SHOULD be recorded in transformation lineage.
+
+Prism is the proposed semantic interpretation and transformation facility. It MAY refract a manuscript into different explicit representations according to declared operation profiles. Those representations are interpretations or derivations, not replacements for the original.
+
+A Sutra records a discrete structured result, observation or transition from these operations. dLedger retains the authorized lineage. TaoRain governs the execution boundary and committed outcome. The hydrological cycle then governs whether and how permitted records become Vapor, form Clouds and precipitate through Storms.
+10. Programmable literature and manuscript-native execution
+AmeNet's intended computational medium includes literary content and formal execution within the same organized manuscript environment.
+
+This does not mean every passage is executable. The architecture distinguishes:
+- Readable expression: prose, images by reference, narrative, commentary, mathematical notation and other human-facing material.
+- Structured data: validated types, relations, values, context, state and dependencies that a computation can consume.
+- Executable declaration: a formally specified, authorized operation whose semantics are supported by an interpreter or compatible runtime.
+- Execution result: a new attributable record containing the outcome, inputs, operation version, checks and commitment to its lineage.
+A manuscript can contain, reference or define operations concerning its own structured material. The operation may perform conditional evaluation, traversal, transformation, mathematical computation, rule application, state transition or composition. An operation may also use its surrounding manuscript as an input, context or declared specification.
+10.1 Execution contract
+Every executable declaration MUST identify:
+- Its operation type, language or interpreter profile and version.
+- The referenced inputs and required schema.
+- The declared output and applicable validation requirements.
+- Its authorization scope and permissible state effects.
+- Resource limits and dependencies.
+- Error, cancellation, failure and retry dispositions.
+- Evidence and lineage expected from successful or failed execution.
+The runtime MUST validate the declaration before execution. Unknown syntax, unsupported operations, ambiguous formal semantics, expired permissions, missing dependencies or invalid inputs MUST cause an explicit error or refusal, not improvised execution. Natural-language instructions MAY be interpreted through a declared mechanism, but their machine-produced meaning MUST be distinguished from the source and confirmed or validated where required.
+10.2 Formal execution relation
+A proposed semantic contract is:
+Execute(M, O, I, S, C, P)
+    → (R, S', L) or Error
+Where:
+- M is the identified manuscript revision.
+- O is the validated operation declaration.
+- I is the committed input set.
+- S is the current authorized execution state.
+- C is the supported runtime/interpreter profile.
+- P is the enforced permission and resource policy.
+- R is the declared result.
+- S' is the resulting authorized state or the original state if no mutation occurs.
+- L is the lineage and verification record.
+Execution MUST NOT silently modify unrelated state. Deterministic operations SHOULD reproduce their result under the same declared inputs and execution semantics. Operations involving uncertainty, external data or nondeterministic behavior MUST disclose that behavior and retain the relevant available observations and parameters.
+
+The relation above records the intended computation boundary. It is not a claim that the formal manuscript language or interpreter has already been implemented.
+11. Orchards as knowledge-processing environments
+Orchards provide the intended execution and application environment for manuscript-native operations. An Orchard can read permitted manuscript material, build or query semantic relationships, evaluate declared rules, perform transformations, manage authorized working state, and return structured results.
+
+The local Orchard MUST operate within the node's declared resource, data and interface permissions. A distributed Orchard MAY issue an authorized computation manifest to compatible consenting peers. The manifest SHOULD identify the manuscript revision, required inputs, operation and runtime profile, resource budget, verification method and expected result.
+
+A participating device need not receive the entire corpus to process an authorized portion. Returned results MUST be verified under the declared operation-specific method and linked to the input commitments. If interpretation or execution uses external services, the dependency MUST be disclosed; the service does not become an owner of the manuscript's sovereign state merely by providing an operation.
+
+Failed, partial and unverified results MUST NOT be represented as committed successful knowledge. Action-producing computations require the same declared authorization as other operations, independent of whether the instruction originated in a manuscript.
+12. Knowledge evolution, revisions and lineage
+A manuscript may evolve through the creation of new revisions, annotations, derived structures, relationships and operations. The logical work identity is distinct from the exact revision identity.
+
+Authorized change MUST be traceable to its parent or input revision. The system SHOULD retain original source records, revision relationships, differences and producing operations where allowed by retention policy. Independent branches or interpretations MAY coexist.
+
+Reconciliation MUST apply the rules appropriate to the record type:
+- Identical immutable records can be recognized by their integrity commitments.
+- Divergent revisions may be retained separately, merged by defined rules, or presented as conflicts.
+- Competing interpretations should remain attributable rather than silently overwriting one another.
+- A derived assertion must remain linked to the evidence or method from which it was obtained.
+- Retraction or supersession may change the status of a record without misrepresenting it as never having existed.
+The term evolution describes structured, attributable changes in knowledge and computation. It does not imply self-generated truth, autonomous permission to rewrite the corpus, biological evolution, or consciousness.
+13. White-Net distribution of manuscript-native knowledge
+The White-Net extends the knowledge environment beyond an individual device through the same sovereign communication and memory model described in the transport and operational addenda.
+- A node retains its authorized manuscripts and computational state in its Puddle.
+- Permitted manuscript records, references, revisions, work declarations and results may be expressed as authenticated Vapor.
+- Frequency supplies compatibility and resonance relationships; permissions separately govern access.
+- Clouds maintain distributed collections of permitted manuscript records or their committed references, according to the membership and retention profile.
+- Storms coordinate authorized delivery, synchronization or distributed work across compatible carriers.
+- CloudSync identifies relevant differences and reconciles authorized state and lineage.
+- Surviving nodes may retain and renew permitted material or resume supported replicated operations when the authoring device is unavailable.
+- Deep Puddle supplies the intended longer-term collection and restoration capability.
+The distributed ecosystem may therefore maintain many locally sovereign but interconnected corpora. There is no requirement that every node store every manuscript or accept the same interpretation. Distributed access depends on valid retained copies, reachable paths, consent, compatible semantics and adequate resources.
+14. Provenance, sovereignty, preservation and evidential integrity
+Knowledge sovereignty means control over the local possession, representation, interpretation, sharing and processing of authorized material. It does not establish authorship of another person's work, erase rights, guarantee deletion of remote copies, or establish the truth of the material.
+
+The manuscript-native environment MUST distinguish the following:
+Category	Required distinction
+Authenticated source	Evidence of a record's origin or integrity, not proof that every statement is accurate.
+Author's assertion	A claim attributed to its source and context.
+Evidence	Material explicitly identified as supporting or challenging an assertion.
+Fiction and hypothetical material	Structured expression valid within its declared narrative or hypothetical context.
+Derived interpretation	An attributable result of a declared human or computational transformation.
+Computed result	A result of an identified operation under declared inputs and execution semantics.
+Verified result	A result checked through a documented method and within its assumptions and scope.
+The system SHOULD protect sensitive source material, permissions, private keys and local execution state; prevent unauthorized sharing and execution; retain relevant attribution; and maintain declared archival and deletion policies. Original and derived representations MUST be distinguishable. A lossless preservation requirement applies to the specified original artifact and verified retained copies, not a guarantee of eternal retention or the ability to reconstruct missing data.
+15. Implementation conformance and validation
+A manuscript-native runtime must be capable of operating on a formal representation of manuscript records, not simply storing and displaying text. A network transfer of a text file alone is insufficient evidence of semantic interpretation or manuscript-native execution.
+Target capability	Acceptance condition	Current disposition
+Local structured record storage	Original and derived records persist with inspectable identifiers and commitments.	Bounded local storage demonstrated; general manuscript storage pending.
+Manuscript parser and canonical format	Independent compatible parsers validate the same schema and record semantics.	Formal profile remains to be defined.
+Structural representation	Sections, passages, declarations and references remain separately addressable and reconstructable.	Target specification.
+Semantic representation and queries	Typed relationships support reproducible declared queries with provenance.	Target specification.
+Literary integrity	Narrative context, translation, annotation and source expression remain distinguishable.	Target specification.
+Scrub and Prism transformations	Authorized transformations create attributable derived records without losing required source information.	Complete implementation unverified.
+Sutra and ledger lineage	Operations emit structured, durable, verifiable history and recovery records.	Described in manuscript; full integration unverified.
+Manuscript execution	Formal declarations produce valid, authorized results independently of presentation format.	Full interpreter and execution language pending.
+Distributed memory and execution	Authorized records and work synchronize and recover across devices.	Bounded White-Net data and pure calculation verified; general manuscript operations pending.
+Manuscript evolution	Authorized revisions branch and reconcile under declared rules without misrepresenting originals.	Target specification.
+Resilience and security	Malformed records, unauthorized operations, resource overuse, partitions and recovery produce safe dispositions.	Partial prototype validation; full knowledge-runtime threat model and tests pending.
+Global deployment	Independent geographically distributed devices operate across real authorized communication carriers.	Not yet verified.
+The laboratory White-Net prototype's Generation VI result remains 87/87 final check groups passed. Those checks demonstrate the bounded network, memory, deterministic computation and recovery implementation. They do not by themselves demonstrate a complete literary-semantic engine, general automatic interpretation, or the full manuscript-native language.
+
+The next distinct engineering milestone is a formal manuscript object schema, parser, validator, semantic relationship index, typed operation interpreter, local persistent lineage store, and reproducible tests. Only then should distributed knowledge execution be validated across the White-Net.
+16. Formal status and conclusion
+AmeNet's White-Net and manuscript-native computing model address different aspects of the same intended architecture.
+
+The White-Net forms the sovereign communication and computational infrastructure. The manuscript-native layer defines how written expression becomes structured, addressable, interpretable, transformable and potentially executable material within that infrastructure. Puddles preserve local manuscripts; Prism and Scrub organize proposed transformations; Sutras and dLedger express provenance and transition history; TaoRain governs settlement; Orchards provide execution; Clouds and Storms distribute eligible knowledge and results across autonomous devices.
+
+AmeNet is consequently designed not only as a network for communication and resource sharing, but also as a proposed document- and knowledge-centered computational environment whose native objects may carry expression, relationships, logic, memory and lineage.
+
+The complete manuscript-native language, formal operational semantics, semantic and literary processing, durable knowledge evolution and global deployment remain distinct engineering goals. The original architectural manuscript is their specification and public expression; the implemented runtime must establish the corresponding computational capabilities through reproducible execution.
+
+AmeNet — A sovereign, manuscript-native computational ecosystem.
+
+Knowledge is represented, interpreted, transformed, retained and shared. The White-Net is its infrastructure; the manuscript is its intended computational medium.
+Record provenance
+This standalone addendum is based on the supplied consolidated manuscript on Amenet(2).md (SHA-256 a591171c1d7268ac13358f1c9aba72f8905e151010d40b35801f85260a2141b2), its manuscript-native representation and execution boundaries, the earlier White-Net operational architecture, and the Generation VI laboratory closure record. The source remains unchanged. The native record contract, execution relation and validation matrix are proposed technical expansions for creator review, not pre-existing implemented specifications. No additional tests were executed in preparing this document.
