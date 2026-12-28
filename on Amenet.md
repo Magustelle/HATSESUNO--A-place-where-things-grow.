@@ -28,7 +28,7 @@ Public disclosure does not constitute a grant of intellectual property rights or
 
 
 
-
+AmeNet's knowledge-processing architecture could support Hatsuseno intelligence , reasoning and learning within that infrastructure
 
 I created AmeNet. You are welcome to read and study it, but I am not giving away ownership of my work. You cannot freely copy my protected writing, diagrams or code, or pass them off as your own.
 
